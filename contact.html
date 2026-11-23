@@ -1,0 +1,1014 @@
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Altezza Group Ahmedabad</title>
+    <meta name="description" content="Get in touch with Altezza Group for premium residential and commercial property enquiries in Ahmedabad.">
+    <meta name="theme-color" content="#171817">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        :root {
+            --dark: #171817;
+            --dark-soft: #22231f;
+            --gold: #c2a36b;
+            --gold-light: #dfc99c;
+            --ivory: #f5f1e9;
+            --muted: #a8a59d;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: var(--ivory);
+            color: var(--dark);
+        }
+
+        h1, h2, h3, .serif {
+            font-family: 'Cinzel', serif;
+        }
+
+        .nav-link {
+            position: relative;
+            transition: color .3s ease;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -7px;
+            width: 0;
+            height: 1px;
+            background: var(--gold);
+            transition: width .3s ease;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--gold-light);
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        #mobileMenu {
+            transition: all .3s ease;
+        }
+
+        .gold-button {
+            background: var(--gold);
+            color: var(--dark);
+            transition: all .3s ease;
+        }
+
+        .gold-button:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+        }
+
+        .contact-hero {
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(15,16,14,.94) 0%,
+                    rgba(15,16,14,.82) 50%,
+                    rgba(15,16,14,.50) 100%
+                ),
+                url('https://ik.imagekit.io/iuiy6mihw/TSG_RealEstate/TSG_slider5.jpeg') center/cover no-repeat;
+        }
+
+        .gold-line {
+            width: 55px;
+            height: 1px;
+            background: var(--gold);
+        }
+
+        .contact-card {
+            background: #22231f;
+            border: 1px solid rgba(194,163,107,.20);
+            transition: all .35s ease;
+        }
+
+        .contact-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-5px);
+        }
+
+        .form-input {
+            width: 100%;
+            background: #1b1c19;
+            border: 1px solid rgba(194,163,107,.30);
+            padding: 14px 16px;
+            color: white;
+            outline: none;
+            font-family: 'Outfit', sans-serif;
+            font-size: 14px;
+            transition: border .3s ease;
+        }
+
+        .form-input:focus {
+            border-color: var(--gold);
+        }
+
+        .form-input::placeholder {
+            color: #88877f;
+        }
+
+        .form-input option {
+            color: #171817;
+        }
+
+        textarea.form-input {
+            resize: vertical;
+            min-height: 130px;
+        }
+
+        .social-link {
+            transition: all .3s ease;
+        }
+
+        .social-link:hover {
+            color: var(--gold-light);
+            transform: translateY(-3px);
+        }
+
+        @media(max-width: 767px) {
+            .contact-hero {
+                background-position: 62% center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header id="mainHeader" class="fixed top-0 left-0 w-full z-50 bg-[#171817]/95 backdrop-blur-md border-b border-white/10">
+
+    <div class="max-w-7xl mx-auto px-5 lg:px-8">
+
+        <div class="flex items-center justify-between h-20">
+
+            <a href="index.html" class="flex items-center shrink-0">
+                <img
+                    src="https://ik.imagekit.io/iuiy6mihw/TSG_RealEstate/residential_logo.png"
+                    alt="Altezza Group Logo"
+                    class="h-[64px] sm:h-[70px] lg:h-[74px] w-auto object-contain"
+                >
+            </a>
+
+            <nav class="hidden lg:flex items-center gap-8 text-sm text-white/90">
+
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="residential.html" class="nav-link">Residential</a>
+                <a href="commercial.html" class="nav-link">Commercial</a>
+                <a href="index.html#about" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+
+            </nav>
+
+            <a href="#contact-form"
+               class="hidden lg:inline-flex bg-[#c2a36b] text-[#171817] px-6 py-3 text-xs font-semibold tracking-wider uppercase hover:bg-[#dfc99c] transition">
+
+                Enquire Now
+
+            </a>
+
+            <button id="menuBtn"
+                    class="lg:hidden text-white text-2xl w-10 h-10"
+                    aria-label="Open menu"
+                    aria-expanded="false">
+
+                <i class="fas fa-bars"></i>
+
+            </button>
+
+        </div>
+    </div>
+
+    <!-- Mobile Menu -->
+
+    <div id="mobileMenu" class="hidden lg:hidden bg-[#171817] border-t border-white/10 shadow-xl">
+
+        <nav class="flex flex-col px-6 py-5 gap-5 text-sm text-white">
+
+            <a href="index.html" class="mobile-link">Home</a>
+            <a href="residential.html" class="mobile-link">Residential</a>
+            <a href="commercial.html" class="mobile-link">Commercial</a>
+            <a href="index.html#about" class="mobile-link">About Us</a>
+            <a href="contact.html" class="mobile-link text-[#dfc99c]">Contact</a>
+
+            <a href="#contact-form"
+               class="bg-[#c2a36b] text-[#171817] text-center py-3 font-semibold uppercase tracking-wider text-xs">
+
+                Enquire Now
+
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<!-- ================= HERO SECTION ================= -->
+
+<section class="contact-hero min-h-[540px] md:min-h-[620px] flex items-center relative">
+
+    <div class="absolute inset-0 bg-black/10"></div>
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 w-full relative z-10 pt-24">
+
+        <div class="max-w-3xl" data-aos="fade-up">
+
+            <div class="flex items-center gap-4 mb-7">
+
+                <div class="gold-line"></div>
+
+                <p class="text-[#dfc99c] text-xs tracking-[.35em] uppercase">
+                    Altezza Group
+                </p>
+
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-[68px] leading-[1.2] text-white">
+
+                Let's Start A
+                <span class="block text-[#dfc99c]">Conversation.</span>
+
+            </h1>
+
+            <p class="text-white/65 text-base md:text-lg leading-8 mt-7 max-w-xl font-light">
+
+                Whether you are looking for your dream home or the right
+                commercial opportunity, our team is here to guide you.
+
+            </p>
+
+            <a href="#contact-form"
+               class="gold-button inline-flex items-center gap-3 px-8 py-4 mt-9 text-xs tracking-[.18em] uppercase font-semibold">
+
+                Get In Touch
+                <i class="fas fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="absolute bottom-8 right-8 hidden md:flex items-center gap-4 text-white/60 text-xs tracking-[.2em] uppercase">
+
+        <span class="gold-line"></span>
+        Ahmedabad, Gujarat
+
+    </div>
+
+</section>
+
+
+<!-- ================= INTRO STRIP ================= -->
+
+<section class="bg-[#22231f] py-9 border-y border-[#c2a36b]/20">
+
+    <div class="max-w-7xl mx-auto px-6 grid sm:grid-cols-3 gap-7 text-center">
+
+        <div>
+            <p class="text-[#dfc99c] text-xs tracking-[.25em] uppercase">
+                Residential
+            </p>
+            <p class="text-white/65 text-sm mt-2">
+                Find Your Perfect Home
+            </p>
+        </div>
+
+        <div class="sm:border-x border-white/10">
+            <p class="text-[#dfc99c] text-xs tracking-[.25em] uppercase">
+                Commercial
+            </p>
+            <p class="text-white/65 text-sm mt-2">
+                Explore Business Spaces
+            </p>
+        </div>
+
+        <div>
+            <p class="text-[#dfc99c] text-xs tracking-[.25em] uppercase">
+                Consulting
+            </p>
+            <p class="text-white/65 text-sm mt-2">
+                Personalised Assistance
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT INFORMATION & FORM ================= -->
+
+<section id="contact-form" class="bg-[#171817] py-20 md:py-28 px-5 relative overflow-hidden">
+
+    <div class="absolute -top-40 -left-40 w-96 h-96 bg-[#c2a36b]/5 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto relative z-10">
+
+        <!-- Section Heading -->
+
+        <div class="text-center mb-16" data-aos="fade-up">
+
+            <div class="flex justify-center mb-5">
+                <div class="gold-line"></div>
+            </div>
+
+            <p class="text-[#c2a36b] text-xs tracking-[.3em] uppercase mb-4">
+                We Would Love To Hear From You
+            </p>
+
+            <h2 class="text-3xl md:text-5xl text-white">
+                Get In <span class="text-[#dfc99c]">Touch</span>
+            </h2>
+
+            <p class="text-white/50 max-w-xl mx-auto mt-5 leading-7 font-light">
+                Have a question or looking for your next property?
+                Reach out to us and let's discuss your requirements.
+            </p>
+
+        </div>
+
+
+        <div class="grid lg:grid-cols-5 gap-10 lg:gap-14 items-start">
+
+            <!-- LEFT CONTACT DETAILS -->
+
+            <div class="lg:col-span-2" data-aos="fade-right">
+
+                <p class="text-[#dfc99c] text-xs tracking-[.25em] uppercase mb-4">
+                    Contact Information
+                </p>
+
+                <h3 class="text-2xl md:text-3xl text-white leading-relaxed mb-5">
+                    We're Here To Help You Find The Right Space.
+                </h3>
+
+                <p class="text-white/50 text-sm leading-8 mb-10">
+                    Connect with our team for property details,
+                    project enquiries, site visits and personalised assistance.
+                </p>
+
+
+                <!-- Phone -->
+
+                <div class="contact-card p-5 flex gap-5 items-start mb-5">
+
+                    <div class="w-12 h-12 bg-[#c2a36b] text-[#171817] flex items-center justify-center shrink-0 text-lg">
+                        <i class="fas fa-phone"></i>
+                    </div>
+
+                    <div>
+
+                        <p class="text-[#dfc99c] text-xs uppercase tracking-[.2em] mb-3">
+                            Call Us
+                        </p>
+
+                        <a href="tel:+919638604688"
+                           class="block text-white/80 text-sm hover:text-[#dfc99c] transition mb-2">
+                            +91 96386 04688
+                        </a>
+
+                        <a href="tel:+919090040423"
+                           class="block text-white/80 text-sm hover:text-[#dfc99c] transition">
+                            +91 90900 40423
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Address -->
+
+                <div class="contact-card p-5 flex gap-5 items-start mb-5">
+
+                    <div class="w-12 h-12 bg-[#c2a36b] text-[#171817] flex items-center justify-center shrink-0 text-lg">
+                        <i class="fas fa-location-dot"></i>
+                    </div>
+
+                    <div>
+
+                        <p class="text-[#dfc99c] text-xs uppercase tracking-[.2em] mb-3">
+                            Visit Our Office
+                        </p>
+
+                        <p class="text-white/70 text-sm leading-7">
+                            I-322, Third Floor, Titanium City Center Mall,
+                            Satellite, Ahmedabad, Gujarat.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Instagram -->
+
+                <div class="contact-card p-5 flex gap-5 items-start">
+
+                    <div class="w-12 h-12 bg-[#c2a36b] text-[#171817] flex items-center justify-center shrink-0 text-lg">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+
+                    <div>
+
+                        <p class="text-[#dfc99c] text-xs uppercase tracking-[.2em] mb-3">
+                            Follow Us
+                        </p>
+
+                        <a href="https://www.instagram.com/tsg_real_estate_22/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="text-white/70 text-sm hover:text-[#dfc99c] transition">
+
+                            @tsg_real_estate_22
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Social Links -->
+
+                <div class="mt-10 pt-8 border-t border-white/10">
+
+                    <p class="text-white/40 text-xs uppercase tracking-[.2em] mb-5">
+                        Connect With Us
+                    </p>
+
+                    <div class="flex gap-4">
+
+                        <a href="https://www.instagram.com/tsg_real_estate_22/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="Instagram"
+                           class="social-link w-11 h-11 border border-white/15 text-white/70 flex items-center justify-center">
+
+                            <i class="fab fa-instagram"></i>
+
+                        </a>
+
+                        <a href="https://wa.me/919638604688"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="WhatsApp"
+                           class="social-link w-11 h-11 border border-white/15 text-white/70 flex items-center justify-center">
+
+                            <i class="fab fa-whatsapp"></i>
+
+                        </a>
+
+                        <a href="tel:+919638604688"
+                           aria-label="Call Us"
+                           class="social-link w-11 h-11 border border-white/15 text-white/70 flex items-center justify-center">
+
+                            <i class="fas fa-phone"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT ENQUIRY FORM -->
+
+            <div class="lg:col-span-3" data-aos="fade-left">
+
+                <div class="bg-[#22231f] border border-[#c2a36b]/25 p-6 sm:p-9 md:p-11">
+
+                    <div class="mb-9">
+
+                        <p class="text-[#c2a36b] text-xs tracking-[.25em] uppercase mb-3">
+                            Send Us An Enquiry
+                        </p>
+
+                        <h3 class="text-2xl md:text-3xl text-white">
+                            Request A Callback
+                        </h3>
+
+                        <p class="text-white/45 text-sm mt-3 leading-7">
+                            Fill in your details and our team will get in touch with you.
+                        </p>
+
+                    </div>
+
+
+                   <form id="whatsappBookingForm" class="space-y-6">
+
+    <!-- Name and Phone -->
+    <div class="grid sm:grid-cols-2 gap-5">
+
+        <div>
+            <label for="name" class="block text-[#dfc99c] text-xs uppercase tracking-wider mb-3">
+                Full Name *
+            </label>
+
+            <input
+                type="text"
+                id="name"
+                name="name"
+                required
+                maxlength="80"
+                autocomplete="name"
+                placeholder="Enter your full name"
+                class="form-input"
+            >
+        </div>
+
+        <div>
+            <label for="phone" class="block text-[#dfc99c] text-xs uppercase tracking-wider mb-3">
+                Phone Number *
+            </label>
+
+            <input
+                type="tel"
+                id="phone"
+                name="phone"
+                required
+                pattern="[0-9+\-\s]{10,15}"
+                autocomplete="tel"
+                placeholder="Enter phone number"
+                class="form-input"
+            >
+        </div>
+
+    </div>
+
+    <!-- Email and Property Type -->
+    <div class="grid sm:grid-cols-2 gap-5">
+
+        <div>
+            <label for="email" class="block text-[#dfc99c] text-xs uppercase tracking-wider mb-3">
+                Email Address
+            </label>
+
+            <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                placeholder="Enter email address"
+                class="form-input"
+            >
+        </div>
+
+        <div>
+            <label for="property" class="block text-[#dfc99c] text-xs uppercase tracking-wider mb-3">
+                Interested In *
+            </label>
+
+            <select
+                id="property"
+                name="property"
+                required
+                class="form-input"
+            >
+                <option value="" disabled selected>Select Property Type</option>
+                <option value="Status Altezza - Residential">Status Altezza</option>
+                <option value="Altezza One - Commercial">Altezza One</option>
+                <option value="Residential Properties">Residential Properties</option>
+                <option value="Commercial Properties">Commercial Properties</option>
+                <option value="General Enquiry">General Enquiry</option>
+            </select>
+        </div>
+
+    </div>
+
+    <!-- Message -->
+    <div>
+        <label for="message" class="block text-[#dfc99c] text-xs uppercase tracking-wider mb-3">
+            Your Message
+        </label>
+
+        <textarea
+            id="message"
+            name="message"
+            rows="5"
+            maxlength="1000"
+            placeholder="Tell us about your requirements..."
+            class="form-input"
+        ></textarea>
+    </div>
+
+    <!-- Submit -->
+    <button
+        type="submit"
+        class="gold-button w-full py-4 text-xs uppercase tracking-[.2em] font-semibold"
+    >
+        Submit Enquiry
+        <i class="fas fa-arrow-right ml-2"></i>
+    </button>
+
+    <p class="text-white/35 text-xs text-center">
+        Your enquiry will open in WhatsApp for submission.
+    </p>
+
+</form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="bg-[#171817] pt-16 pb-8 border-t border-[#c2a36b]/20">
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12">
+
+            <!-- BRAND -->
+
+            <div>
+
+                <a href="index.html">
+                    <img
+                        src="https://ik.imagekit.io/iuiy6mihw/TSG_RealEstate/residential_logo.png"
+                        alt="Altezza Group Logo"
+                        class="h-[64px] sm:h-[70px] lg:h-[74px] w-auto object-contain"
+                    >
+                </a>
+
+                <p class="text-white/50 text-sm leading-7 max-w-xs mt-4">
+
+                    Your property partner for thoughtfully selected
+                    residential and commercial opportunities.
+
+                </p>
+
+            </div>
+
+
+            <!-- QUICK LINKS -->
+
+            <div>
+
+                <h4 class="text-[#dfc99c] text-xs tracking-[.2em] uppercase mb-6">
+                    Quick Links
+                </h4>
+
+                <ul class="space-y-3 text-sm text-white/60">
+
+                    <li><a href="index.html" class="hover:text-[#dfc99c] transition">Home</a></li>
+                    <li><a href="index.html#about" class="hover:text-[#dfc99c] transition">About Us</a></li>
+                    <li><a href="index.html#projects" class="hover:text-[#dfc99c] transition">Our Projects</a></li>
+                    <li><a href="index.html#gallery" class="hover:text-[#dfc99c] transition">Gallery</a></li>
+                    <li><a href="contact.html" class="hover:text-[#dfc99c] transition">Contact</a></li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- PROJECTS -->
+
+            <div>
+
+                <h4 class="text-[#dfc99c] text-xs tracking-[.2em] uppercase mb-6">
+                    Our Projects
+                </h4>
+
+                <ul class="space-y-3 text-sm text-white/60">
+
+                    <li><a href="residential.html" class="hover:text-[#dfc99c] transition">Status Altezza</a></li>
+                    <li><a href="commercial.html" class="hover:text-[#dfc99c] transition">Altezza One</a></li>
+                    <li><a href="residential.html" class="hover:text-[#dfc99c] transition">Residential Properties</a></li>
+                    <li><a href="commercial.html" class="hover:text-[#dfc99c] transition">Commercial Properties</a></li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- CONTACT -->
+
+            <div>
+
+                <h4 class="text-[#dfc99c] text-xs tracking-[.2em] uppercase mb-6">
+                    Get In Touch
+                </h4>
+
+                <ul class="space-y-3 text-sm text-white/60">
+
+                    <li>
+                        <a href="tel:+919638604688" class="hover:text-[#dfc99c] transition">
+                            +91 96386 04688
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="tel:+919090040423" class="hover:text-[#dfc99c] transition">
+                            +91 90900 40423
+                        </a>
+                    </li>
+
+                    <li class="leading-6">
+                        I-322, Third Floor, Titanium City Center Mall, Satellite, Ahmedabad.
+                    </li>
+
+                    <li>
+
+                        <a href="https://www.instagram.com/tsg_real_estate_22/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="hover:text-[#dfc99c] transition">
+
+                            <i class="fab fa-instagram mr-2"></i>
+                            Instagram
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <!-- DISCLAIMER -->
+
+        <div class="border-t border-white/10 pt-5 pb-5">
+
+            <p class="text-white/40 text-[11px] leading-6">
+
+                <span class="text-[#dfc99c] font-semibold">Disclaimer:</span>
+
+                All project details, images, specifications and information
+                displayed on this website are for general informational
+                purposes only and are subject to change without prior notice.
+                Please contact us for the latest details.
+
+            </p>
+
+        </div>
+
+
+        <!-- COPYRIGHT -->
+
+        <div class="border-t border-white/10 pt-7 flex flex-col md:flex-row justify-between gap-4 text-xs text-white/40">
+
+            <p>© 2026 TSG Real Estate Consulting. All Rights Reserved.</p>
+
+            <p>Designed for Better Living & Business.</p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- ================= FLOATING WHATSAPP ================= -->
+
+<a href="https://wa.me/919638604688?text=Enquiry%20from%20website"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with Altezza Group on WhatsApp"
+   class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center text-3xl shadow-xl hover:scale-110 transition">
+
+    <i class="fab fa-whatsapp"></i>
+
+</a>
+
+
+<!-- ================= BACK TO TOP ================= -->
+
+<button id="backToTop"
+        aria-label="Back to top"
+        class="fixed bottom-24 right-7 z-40 w-11 h-11 bg-[#c2a36b] text-[#171817] hidden items-center justify-center shadow-lg hover:bg-[#dfc99c] transition">
+
+    <i class="fas fa-arrow-up"></i>
+
+</button>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script>
+
+    // AOS
+
+    AOS.init({
+        duration: 900,
+        once: true,
+        offset: 70
+    });
+
+
+    // MOBILE NAVBAR
+
+    (function() {
+
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const header = document.getElementById('mainHeader');
+
+        function openMenu() {
+
+            mobileMenu.classList.remove('hidden');
+
+            menuBtn.setAttribute('aria-expanded', 'true');
+
+            const icon = menuBtn.querySelector('i');
+
+            icon.classList.remove('fa-bars');
+            icon.classList.add('fa-times');
+
+        }
+
+        function closeMenu() {
+
+            mobileMenu.classList.add('hidden');
+
+            menuBtn.setAttribute('aria-expanded', 'false');
+
+            const icon = menuBtn.querySelector('i');
+
+            icon.classList.remove('fa-times');
+            icon.classList.add('fa-bars');
+
+        }
+
+        menuBtn.addEventListener('click', function(e) {
+
+            e.stopPropagation();
+
+            if (mobileMenu.classList.contains('hidden')) {
+                openMenu();
+            } else {
+                closeMenu();
+            }
+
+        });
+
+        // Close on scroll
+
+        window.addEventListener('scroll', function() {
+
+            if (!mobileMenu.classList.contains('hidden')) {
+                closeMenu();
+            }
+
+        }, { passive: true });
+
+        // Close outside
+
+        document.addEventListener('click', function(e) {
+
+            if (
+                !mobileMenu.classList.contains('hidden') &&
+                !header.contains(e.target)
+            ) {
+                closeMenu();
+            }
+
+        });
+
+        // Close after clicking link
+
+        mobileMenu.querySelectorAll('a').forEach(link => {
+
+            link.addEventListener('click', closeMenu);
+
+        });
+
+        // Escape key
+
+        document.addEventListener('keydown', function(e) {
+
+            if (e.key === 'Escape') {
+                closeMenu();
+            }
+
+        });
+
+        // Reset on desktop resize
+
+        window.addEventListener('resize', function() {
+
+            if (window.innerWidth >= 1024) {
+                closeMenu();
+            }
+
+        });
+
+    })();
+
+
+    // BACK TO TOP
+
+    const backToTop = document.getElementById('backToTop');
+
+    window.addEventListener('scroll', function() {
+
+        if (window.scrollY > 400) {
+
+            backToTop.classList.remove('hidden');
+            backToTop.classList.add('flex');
+
+        } else {
+
+            backToTop.classList.add('hidden');
+            backToTop.classList.remove('flex');
+
+        }
+
+    });
+
+    backToTop.addEventListener('click', function() {
+
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+
+    });
+
+
+    // WHATSAPP ENQUIRY FORM
+
+    document.getElementById('enquiryForm').addEventListener('submit', function(e) {
+
+        e.preventDefault();
+
+        const name = document.getElementById('name').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const property = document.getElementById('property').value;
+        const message = document.getElementById('message').value.trim();
+
+        const whatsappMessage =
+`Hello Altezza Group,
+
+I would like to enquire about your property.
+
+Name: ${name}
+Phone: ${phone}
+Email: ${email || 'Not provided'}
+Interested In: ${property}
+
+Message: ${message || 'No additional message'}
+
+Thank you.`;
+
+        const whatsappURL =
+            'https://wa.me/919638604688?text=' +
+            encodeURIComponent(whatsappMessage);
+
+        window.open(whatsappURL, '_blank', 'noopener,noreferrer');
+
+    });
+
+</script>
+
+</body>
+</html>

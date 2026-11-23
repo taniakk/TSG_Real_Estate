@@ -1414,60 +1414,69 @@ document.addEventListener("DOMContentLoaded", function () {
                     Request Project Details
                 </h3>
 
-                <form id="enquiryForm" class="space-y-5">
+               <form class="whatsappBookingForm space-y-5">
 
-                    <input
-                        type="text"
-                        id="name"
-                        placeholder="Your Full Name"
-                        class="form-input"
-                        required
-                    >
+    <input
+        type="text"
+        id="name"
+        name="name"
+        placeholder="Your Full Name"
+        class="form-input"
+        required
+    >
 
-                    <input
-                        type="tel"
-                        id="phone"
-                        placeholder="Your Phone Number"
-                        class="form-input"
-                        required
-                    >
+    <input
+        type="tel"
+        id="phone"
+        name="phone"
+        placeholder="Your Phone Number"
+        class="form-input"
+        required
+    >
 
-                    <input
-                        type="email"
-                        id="email"
-                        placeholder="Your Email Address"
-                        class="form-input"
-                    >
+    <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Your Email Address"
+        class="form-input"
+    >
 
-                    <select id="interest" class="form-input" required>
-                        <option value="">Interested In</option>
-                        <option value="Office Space">Office Space</option>
-                        <option value="Retail Space">Retail Space</option>
-                        <option value="Showroom">Showroom</option>
-                        <option value="Investment Enquiry">Investment Enquiry</option>
-                        <option value="General Project Information">General Project Information</option>
-                    </select>
+    <select
+        id="interest"
+        name="interest"
+        class="form-input"
+        required
+    >
+        <option value="">Interested In</option>
+        <option value="Office Space">Office Space</option>
+        <option value="Retail Space">Retail Space</option>
+        <option value="Showroom">Showroom</option>
+        <option value="Investment Enquiry">Investment Enquiry</option>
+        <option value="General Project Information">General Project Information</option>
+    </select>
 
-                    <textarea
-                        id="message"
-                        rows="4"
-                        placeholder="Tell us more about your requirement..."
-                        class="form-input resize-none"
-                    ></textarea>
+    <textarea
+        id="message"
+        name="message"
+        rows="4"
+        placeholder="Tell us more about your requirement..."
+        class="form-input resize-none"
+    ></textarea>
 
-                    <button
-                        type="submit"
-                        class="pink-button w-full py-4 text-xs uppercase tracking-[.2em] font-semibold"
-                    >
-                        Submit Enquiry
-                        <i class="fas fa-arrow-right ml-2"></i>
-                    </button>
+    <button
+        type="submit"
+        class="pink-button w-full py-4 text-xs uppercase tracking-[.2em] font-semibold"
+    >
+        Submit Enquiry
+        <i class="fas fa-arrow-right ml-2"></i>
+    </button>
 
-                    <p class="text-xs text-center text-[#9299A4]">
-                        Your enquiry will open directly in WhatsApp.
-                    </p>
+    <p class="text-xs text-center text-[#9299A4]">
+        Your enquiry will open directly in WhatsApp.
+    </p>
 
-                </form>
+</form>
 
             </div>
 
