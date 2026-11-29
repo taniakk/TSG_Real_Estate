@@ -200,6 +200,7 @@
 
 
 
+
 <!-- ================= COMMERCIAL NAVBAR ================= -->
 <header id="commercialNav"
     class="fixed top-0 left-0 w-full z-50 bg-[#172D4B]/95 backdrop-blur-md border-b border-white/10">
@@ -223,18 +224,19 @@
                 <a href="index.html" class="commercial-nav-link">Home</a>
                 <a href="residential.html" class="commercial-nav-link">Residential</a>
                 <a href="commercial.html" class="commercial-nav-link active">Commercial</a>
-                <a href="#about" class="commercial-nav-link">About</a>
+                <a href="#overview" class="commercial-nav-link">About</a>
                 <a href="#contact" class="commercial-nav-link">Contact</a>
 
             </nav>
 
-            <!-- DESKTOP CTA -->
+            <!-- DESKTOP PHONE CTA -->
             <div class="hidden lg:flex items-center justify-end w-[190px]">
 
-                <a href="#contact"
-                    class="inline-flex items-center justify-center bg-[#9F206B] text-white px-6 py-3 text-xs font-semibold tracking-wider uppercase hover:bg-[#79164F] transition">
+                <a href="tel:+919638604688"
+                    class="inline-flex items-center justify-center gap-2 bg-[#9F206B] text-white px-5 py-3 text-xs font-semibold tracking-wider uppercase hover:bg-[#79164F] transition">
 
-                    Enquire Now
+                    <i class="fas fa-phone-alt"></i>
+                    +91 96386 04688
 
                 </a>
 
@@ -267,10 +269,12 @@
             <a href="#about" class="commercial-mobile-link">About</a>
             <a href="#contact" class="commercial-mobile-link">Contact</a>
 
-            <a href="#contact"
-                class="bg-[#9F206B] text-white text-center py-3 font-semibold uppercase tracking-wider text-xs hover:bg-[#79164F] transition">
+            <!-- MOBILE PHONE CTA -->
+            <a href="tel:+919638604688"
+                class="flex items-center justify-center gap-2 bg-[#9F206B] text-white text-center py-3 font-semibold uppercase tracking-wider text-xs hover:bg-[#79164F] transition">
 
-                Enquire Now
+                <i class="fas fa-phone-alt"></i>
+                +91 96386 04688
 
             </a>
 
@@ -279,6 +283,7 @@
     </div>
 
 </header>
+
 
 
 <!-- ================= NAVBAR STYLING ================= -->
@@ -1405,80 +1410,82 @@ document.addEventListener("DOMContentLoaded", function () {
             </div>
 
 
-            <!-- COMMERCIAL ENQUIRY FORM -->
-            <div class="bg-white p-7 md:p-10 border border-[#D9E2ED] shadow-sm" data-aos="fade-left">
+            
+<!-- COMMERCIAL ENQUIRY FORM -->
+<div class="bg-white p-7 md:p-10 border border-[#D9E2ED] shadow-sm" data-aos="fade-left">
 
-                <p class="section-label mb-3">Commercial Enquiry</p>
+    <p class="section-label mb-3">Commercial Enquiry</p>
 
-                <h3 class="text-2xl md:text-3xl text-[#172D4B] mb-8">
-                    Request Project Details
-                </h3>
+    <h3 class="text-2xl md:text-3xl text-[#172D4B] mb-8">
+        Request Project Details
+    </h3>
 
-               <form class="whatsappBookingForm space-y-5">
+    <form class="whatsappBookingForm space-y-5">
 
-    <input
-        type="text"
-        id="name"
-        name="name"
-        placeholder="Your Full Name"
-        class="form-input"
-        required
-    >
+        <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Your Full Name"
+            class="form-input"
+            required
+        >
 
-    <input
-        type="tel"
-        id="phone"
-        name="phone"
-        placeholder="Your Phone Number"
-        class="form-input"
-        required
-    >
+        <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="Your Phone Number"
+            class="form-input"
+            required
+        >
 
-    <input
-        type="email"
-        id="email"
-        name="email"
-        placeholder="Your Email Address"
-        class="form-input"
-    >
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Your Email Address"
+            class="form-input"
+        >
 
-    <select
-        id="interest"
-        name="interest"
-        class="form-input"
-        required
-    >
-        <option value="">Interested In</option>
-        <option value="Office Space">Office Space</option>
-        <option value="Retail Space">Retail Space</option>
-        <option value="Showroom">Showroom</option>
-        <option value="Investment Enquiry">Investment Enquiry</option>
-        <option value="General Project Information">General Project Information</option>
-    </select>
+        <select
+            id="interest"
+            name="interest"
+            class="form-input"
+            required
+        >
+            <option value="">Interested In</option>
+            <option value="Office Space">Office Space</option>
+            <option value="Retail Space">Retail Space</option>
+            <option value="Showroom">Showroom</option>
+            <option value="Investment Enquiry">Investment Enquiry</option>
+            <option value="General Project Information">General Project Information</option>
+        </select>
 
-    <textarea
-        id="message"
-        name="message"
-        rows="4"
-        placeholder="Tell us more about your requirement..."
-        class="form-input resize-none"
-    ></textarea>
+        <textarea
+            id="message"
+            name="message"
+            rows="4"
+            placeholder="Tell us more about your requirement..."
+            class="form-input resize-none"
+        ></textarea>
 
-    <button
-        type="submit"
-        class="pink-button w-full py-4 text-xs uppercase tracking-[.2em] font-semibold"
-    >
-        Submit Enquiry
-        <i class="fas fa-arrow-right ml-2"></i>
-    </button>
+        <button
+            type="submit"
+            class="pink-button w-full py-4 text-xs uppercase tracking-[.2em] font-semibold"
+        >
+            Submit Enquiry
+            <i class="fas fa-arrow-right ml-2"></i>
+        </button>
 
-    <p class="text-xs text-center text-[#9299A4]">
-        Your enquiry will open directly in WhatsApp.
-    </p>
+        <p class="text-xs text-center text-[#9299A4]">
+            Your enquiry will open directly in WhatsApp.
+        </p>
 
-</form>
+    </form>
 
-            </div>
+</div>
+
 
         </div>
     </div>
@@ -1785,6 +1792,47 @@ document.addEventListener("DOMContentLoaded", function () {
 
 </script>
 
+
+<!-- form js -->
+ <script>
+
+document.querySelectorAll('.whatsappBookingForm').forEach(function(form) {
+
+    form.addEventListener('submit', function(e) {
+
+        e.preventDefault();
+
+        const name = form.querySelector('[name="name"]').value.trim();
+        const phone = form.querySelector('[name="phone"]').value.trim();
+        const email = form.querySelector('[name="email"]').value.trim();
+        const interest = form.querySelector('[name="interest"]').value;
+        const message = form.querySelector('[name="message"]').value.trim();
+
+        const whatsappMessage =
+`Hello Altezza Group,
+
+I would like to enquire about Altezza One commercial project.
+
+Full Name: ${name}
+Phone Number: ${phone}
+Email Address: ${email || 'Not provided'}
+Interested In: ${interest}
+
+Message: ${message || 'No additional message'}
+
+Thank you.`;
+
+        const whatsappURL =
+            'https://wa.me/919090040423?text=' +
+            encodeURIComponent(whatsappMessage);
+
+        window.open(whatsappURL, '_blank');
+
+    });
+
+});
+
+ </script>
 
 </body>
 </html>

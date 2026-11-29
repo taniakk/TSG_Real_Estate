@@ -205,6 +205,7 @@
 
 
 
+
 <!-- HOMEPAGE NAVBAR -->
 <header id="mainHeader" class="fixed top-0 left-0 w-full z-50 bg-[#101820]/95 backdrop-blur-md border-b border-white/10">
     <div class="max-w-7xl mx-auto px-5 lg:px-8">
@@ -225,11 +226,14 @@
                 <a href="/contact.html" class="nav-link">Contact</a>
             </nav>
 
-            <a href="/contact.html"
-               class="hidden lg:inline-flex bg-[#C5A46D] text-[#101820] px-6 py-3 text-xs font-semibold tracking-wider uppercase hover:bg-white transition">
-                Enquire Now
+            <!-- DESKTOP PHONE NUMBER -->
+            <a href="tel:+919638604688"
+               class="hidden lg:inline-flex items-center gap-3 bg-[#C5A46D] text-[#101820] px-6 py-3 text-sm font-semibold tracking-wide hover:bg-white transition">
+                <i class="fas fa-phone-alt"></i>
+                +91 96386 04688
             </a>
 
+            <!-- MOBILE MENU BUTTON -->
             <button id="menuBtn" class="menuBtn lg:hidden text-white text-2xl w-10 h-10"
                     aria-label="Open menu" aria-expanded="false">
                 <i class="fas fa-bars"></i>
@@ -237,6 +241,7 @@
         </div>
     </div>
 
+    <!-- MOBILE MENU -->
     <div id="mobileMenu" class="mobileMenu hidden lg:hidden bg-[#101820] border-t border-white/10 shadow-xl">
         <nav class="flex flex-col px-6 py-5 gap-5 text-sm text-white">
             <a href="index.html" class="mobile-link active">Home</a>
@@ -244,12 +249,17 @@
             <a href="commercial.html" class="mobile-link">Commercial</a>
             <a href="#about" class="mobile-link">About Us</a>
             <a href="/contact.html" class="mobile-link">Contact</a>
-            <a href="/contact.html" class="bg-[#C5A46D] text-[#101820] text-center py-3 font-semibold uppercase tracking-wider text-xs">
-                Enquire Now
+
+            <!-- MOBILE PHONE NUMBER -->
+            <a href="tel:+919638604688"
+               class="bg-[#C5A46D] text-[#101820] text-center py-3 font-semibold tracking-wider">
+                <i class="fas fa-phone-alt mr-2"></i>
+                +91 96386 04688
             </a>
         </nav>
     </div>
 </header>
+
 
 
 <script>
@@ -328,51 +338,249 @@
 
 
 
+
 <!-- ================= HERO SECTION ================= -->
-<section class="hero min-h-[720px] md:min-h-[790px] flex items-center relative">
+<section class="hero min-h-[720px] md:min-h-[790px] flex items-center relative py-28 lg:py-24">
+
     <div class="absolute inset-0 bg-black/10"></div>
 
-    <div class="max-w-7xl mx-auto px-6 lg:px-8 w-full relative z-10 pt-24">
-        <div class="max-w-2xl" data-aos="fade-up">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 w-full relative z-10 pt-16">
 
-            <div class="flex items-center gap-4 mb-7">
-                <div class="gold-line"></div>
-                <p class="text-[#dfc99c] text-xs tracking-[.35em] uppercase">
-                    TSG Real Estate Consulting
+        <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+
+            <!-- LEFT CONTENT -->
+            <div class="max-w-2xl" data-aos="fade-up">
+
+                <div class="flex items-center gap-4 mb-7">
+                    <div class="gold-line"></div>
+                    <p class="text-[#dfc99c] text-xs tracking-[.35em] uppercase">
+                        TSG Real Estate Consulting
+                    </p>
+                </div>
+
+                <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-[62px] leading-[1.18] text-white font-medium">
+                    Spaces That
+                    <span class="block text-[#dfc99c]">Define Living.</span>
+                    Investments That
+                    <span class="block">Build Futures.</span>
+                </h1>
+
+                <p class="text-white/70 text-base md:text-lg leading-8 mt-7 max-w-xl font-light">
+                    Discover thoughtfully selected residential and commercial spaces
+                    where exceptional design meets lasting value.
                 </p>
+
+                <div class="flex flex-wrap gap-4 mt-10">
+
+                    <a href="#projects"
+                       class="gold-button px-8 py-4 text-xs tracking-[.18em] uppercase font-semibold">
+                        Explore Properties
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+
+                   <a href="tel:+91963804688"
+   class="outline-button px-8 py-4 text-xs tracking-[.18em] uppercase">
+    <i class="fas fa-phone-alt mr-2"></i>
+    Connect With Us
+</a>
+
+                </div>
+
             </div>
 
-            <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-[68px] leading-[1.18] text-white font-medium">
-                Spaces That
-                <span class="block text-[#dfc99c]">Define Living.</span>
-                Investments That
-                <span class="block">Build Futures.</span>
-            </h1>
 
-            <p class="text-white/70 text-base md:text-lg leading-8 mt-7 max-w-xl font-light">
-                Discover thoughtfully selected residential and commercial spaces
-                where exceptional design meets lasting value.
-            </p>
+            <!-- RIGHT ENQUIRY FORM -->
+            <div data-aos="fade-left">
 
-            <div class="flex flex-wrap gap-4 mt-10">
-                <a href="#projects" class="gold-button px-8 py-4 text-xs tracking-[.18em] uppercase font-semibold">
-                    Explore Properties
-                    <i class="fas fa-arrow-right ml-2"></i>
-                </a>
+                <div class="bg-[#171817]/95 backdrop-blur-md border border-[#c2a36b]/40 p-6 sm:p-8 lg:p-9 shadow-2xl">
 
-                <a href="/contact.html" class="outline-button px-8 py-4 text-xs tracking-[.18em] uppercase">
-                    Connect With Us
-                </a>
+                    <div class="mb-7">
+
+                        <p class="text-[#c2a36b] text-xs tracking-[.3em] uppercase mb-3">
+                            Let's Connect
+                        </p>
+
+                        <h2 class="text-2xl sm:text-3xl text-white">
+                            Enquire <span class="text-[#dfc99c]">Now</span>
+                        </h2>
+
+                        <p class="text-white/55 text-sm mt-3 leading-6">
+                            Share your requirements and our team will help you
+                            find the right property.
+                        </p>
+
+                    </div>
+
+
+                    <form  class="whatsappBookingForm space-y-4">
+
+                        <!-- NAME -->
+                        <div>
+                            <label for="heroName"
+                                   class="block text-[#dfc99c] text-xs uppercase tracking-wider mb-2">
+                                Full Name *
+                            </label>
+
+                            <input
+                                type="text"
+                                id="heroName"
+                                name="name"
+                                required
+                                maxlength="80"
+                                autocomplete="name"
+                                placeholder="Enter your full name"
+                                class="w-full bg-[#22231f] border border-[#c2a36b]/30 px-4 py-3.5 text-white text-sm outline-none focus:border-[#c2a36b] transition"
+                            >
+                        </div>
+
+
+                        <!-- PHONE -->
+                        <div>
+                            <label for="heroPhone"
+                                   class="block text-[#dfc99c] text-xs uppercase tracking-wider mb-2">
+                                Phone Number *
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="heroPhone"
+                                name="phone"
+                                required
+                                pattern="[0-9+\-\s]{10,15}"
+                                autocomplete="tel"
+                                placeholder="Enter your phone number"
+                                class="w-full bg-[#22231f] border border-[#c2a36b]/30 px-4 py-3.5 text-white text-sm outline-none focus:border-[#c2a36b] transition"
+                            >
+                        </div>
+
+
+                        <!-- EMAIL -->
+                        <div>
+                            <label for="heroEmail"
+                                   class="block text-[#dfc99c] text-xs uppercase tracking-wider mb-2">
+                                Email Address
+                            </label>
+
+                            <input
+                                type="email"
+                                id="heroEmail"
+                                name="email"
+                                autocomplete="email"
+                                placeholder="Enter your email address"
+                                class="w-full bg-[#22231f] border border-[#c2a36b]/30 px-4 py-3.5 text-white text-sm outline-none focus:border-[#c2a36b] transition"
+                            >
+                        </div>
+
+
+                        <!-- PROPERTY TYPE -->
+                        <div>
+                            <label for="heroProperty"
+                                   class="block text-[#dfc99c] text-xs uppercase tracking-wider mb-2">
+                                Interested In *
+                            </label>
+
+                            <select
+                                id="heroProperty"
+                                name="property"
+                                required
+                                class="w-full bg-[#22231f] border border-[#c2a36b]/30 px-4 py-3.5 text-white text-sm outline-none focus:border-[#c2a36b] transition"
+                            >
+                                <option value="" disabled selected>
+                                    Select Property Type
+                                </option>
+
+                                <option value="Status Altezza">Status Altezza</option>
+                                <option value="Altezza One">Altezza One</option>
+                                <option value="Residential Properties">Residential Properties</option>
+                                <option value="Commercial Properties">Commercial Properties</option>
+                                <option value="General Enquiry">General Enquiry</option>
+                            </select>
+                        </div>
+
+
+                        <!-- MESSAGE -->
+                        <div>
+                            <label for="heroMessage"
+                                   class="block text-[#dfc99c] text-xs uppercase tracking-wider mb-2">
+                                Your Message
+                            </label>
+
+                            <textarea
+                                id="heroMessage"
+                                name="message"
+                                rows="3"
+                                maxlength="1000"
+                                placeholder="Tell us about your requirements..."
+                                class="w-full bg-[#22231f] border border-[#c2a36b]/30 px-4 py-3.5 text-white text-sm outline-none focus:border-[#c2a36b] transition resize-none"
+                            ></textarea>
+                        </div>
+
+
+                        <!-- SUBMIT -->
+                        <button
+                            type="submit"
+                            class="gold-button w-full py-4 text-xs tracking-[.2em] uppercase font-semibold"
+                        >
+                            Send Enquiry
+                            <i class="fab fa-whatsapp ml-2 text-base"></i>
+                        </button>
+
+                      
+
+                    </form>
+
+                </div>
+
             </div>
 
         </div>
+
     </div>
 
+
+    <!-- LOCATION -->
     <div class="absolute bottom-8 right-8 hidden md:flex items-center gap-4 text-white/60 text-xs tracking-[.2em] uppercase">
         <span class="gold-line"></span>
         Ahmedabad, Gujarat
     </div>
+
 </section>
+
+
+<!-- ================= HERO WHATSAPP FORM SCRIPT ================= -->
+<script>
+document.getElementById('heroEnquiryForm').addEventListener('submit', function(e) {
+
+    e.preventDefault();
+
+    const name = document.getElementById('heroName').value.trim();
+    const phone = document.getElementById('heroPhone').value.trim();
+    const email = document.getElementById('heroEmail').value.trim();
+    const property = document.getElementById('heroProperty').value;
+    const message = document.getElementById('heroMessage').value.trim();
+
+    const whatsappMessage =
+`Hello Altezza Group,
+
+I would like to enquire about your property.
+
+Name: ${name}
+Phone: ${phone}
+Email: ${email || 'Not provided'}
+Interested In: ${property}
+
+Message: ${message || 'No additional message'}
+
+Thank you.`;
+
+    const whatsappURL =
+        'https://wa.me/919638604688?text=' +
+        encodeURIComponent(whatsappMessage);
+
+    window.open(whatsappURL, '_blank', 'noopener,noreferrer');
+
+});
+</script>
 
 
 <!-- ================= INTRO STRIP ================= -->
@@ -863,6 +1071,44 @@
                 </div>
             </div>
         </div>
+    </div>
+</section>
+
+
+<!-- ================= CTA SECTION ================= -->
+<section class="relative py-20 md:py-28 px-6 bg-[#F7F5F0] overflow-hidden">
+
+    <!-- Subtle Background Decorations -->
+    <div class="absolute -top-32 -right-32 w-96 h-96 bg-[#C5A46D]/10 rounded-full blur-3xl"></div>
+    <div class="absolute -bottom-32 -left-32 w-96 h-96 bg-[#C5A46D]/10 rounded-full blur-3xl"></div>
+
+    <div class="max-w-5xl mx-auto relative z-10 text-center">
+
+        <p class="text-[#A78B56] uppercase tracking-[4px] text-xs md:text-sm mb-5">
+            Your Next Chapter Begins Here
+        </p>
+
+        <h2 class="heading-font text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-[#252522] leading-tight mb-6">
+            Find a Space That
+            <span class="text-[#B3945E] italic">Inspires You.</span>
+        </h2>
+
+        <p class="text-[#68665F] text-sm md:text-base leading-8 max-w-2xl mx-auto mb-10">
+            Whether you are looking for an exceptional home or the right commercial
+            opportunity, let our team help you take the next step. Connect with us
+            to explore possibilities and discover a space that matches your vision.
+        </p>
+
+        <a href="tel:+919638604688"
+           class="inline-flex items-center justify-center gap-3 bg-[#B99B65] text-white px-8 md:px-10 py-4 text-xs md:text-sm font-semibold uppercase tracking-[2px] hover:bg-[#9F824F] transition-all duration-300">
+            <i class="fas fa-phone-alt"></i>
+            Call Us Today
+        </a>
+
+        <p class="text-[#77736B] text-xs tracking-wider mt-5">
+            +91 96386 04688
+        </p>
+
     </div>
 </section>
 
