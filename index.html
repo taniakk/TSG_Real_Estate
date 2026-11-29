@@ -525,17 +525,21 @@
 
 <!-- ================= HERO WHATSAPP FORM SCRIPT ================= -->
 <script>
-document.getElementById('heroEnquiryForm').addEventListener('submit', function(e) {
+document.addEventListener('DOMContentLoaded', function () {
 
-    e.preventDefault();
+    const enquiryForm = document.querySelector('.whatsappBookingForm');
 
-    const name = document.getElementById('heroName').value.trim();
-    const phone = document.getElementById('heroPhone').value.trim();
-    const email = document.getElementById('heroEmail').value.trim();
-    const property = document.getElementById('heroProperty').value;
-    const message = document.getElementById('heroMessage').value.trim();
+    if (enquiryForm) {
+        enquiryForm.addEventListener('submit', function (e) {
 
-    const whatsappMessage =
+            e.preventDefault();
+
+            const name = document.getElementById('heroName').value.trim();
+            const phone = document.getElementById('heroPhone').value.trim();
+            const email = document.getElementById('heroEmail').value.trim();
+            const property = document.getElementById('heroProperty').value;
+
+            const whatsappMessage =
 `Hello Altezza Group,
 
 I would like to enquire about your property.
@@ -545,15 +549,16 @@ Phone: ${phone}
 Email: ${email || 'Not provided'}
 Interested In: ${property}
 
-Message: ${message || 'No additional message'}
-
 Thank you.`;
 
-    const whatsappURL =
-        'https://wa.me/919638604688?text=' +
-        encodeURIComponent(whatsappMessage);
+            const whatsappURL =
+                'https://wa.me/919638604688?text=' +
+                encodeURIComponent(whatsappMessage);
 
-    window.open(whatsappURL, '_blank', 'noopener,noreferrer');
+            window.open(whatsappURL, '_blank');
+
+        });
+    }
 
 });
 </script>

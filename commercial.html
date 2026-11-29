@@ -1793,22 +1793,26 @@ document.addEventListener("DOMContentLoaded", function () {
 </script>
 
 
-<!-- form js -->
+
+<!-- ================= COMMERCIAL FORM WHATSAPP SCRIPT ================= -->
  <script>
+document.addEventListener('DOMContentLoaded', function () {
 
-document.querySelectorAll('.whatsappBookingForm').forEach(function(form) {
+    const commercialForm = document.querySelector('#contact .whatsappBookingForm');
 
-    form.addEventListener('submit', function(e) {
+    if (commercialForm) {
 
-        e.preventDefault();
+        commercialForm.addEventListener('submit', function (e) {
 
-        const name = form.querySelector('[name="name"]').value.trim();
-        const phone = form.querySelector('[name="phone"]').value.trim();
-        const email = form.querySelector('[name="email"]').value.trim();
-        const interest = form.querySelector('[name="interest"]').value;
-        const message = form.querySelector('[name="message"]').value.trim();
+            e.preventDefault();
 
-        const whatsappMessage =
+            const name = commercialForm.querySelector('[name="name"]').value.trim();
+            const phone = commercialForm.querySelector('[name="phone"]').value.trim();
+            const email = commercialForm.querySelector('[name="email"]').value.trim();
+            const interest = commercialForm.querySelector('[name="interest"]').value;
+            const message = commercialForm.querySelector('[name="message"]').value.trim();
+
+            const whatsappMessage =
 `Hello Altezza Group,
 
 I would like to enquire about Altezza One commercial project.
@@ -1822,17 +1826,19 @@ Message: ${message || 'No additional message'}
 
 Thank you.`;
 
-        const whatsappURL =
-            'https://wa.me/919090040423?text=' +
-            encodeURIComponent(whatsappMessage);
+            const whatsappURL =
+                'https://wa.me/919090040423?text=' +
+                encodeURIComponent(whatsappMessage);
 
-        window.open(whatsappURL, '_blank');
+            window.open(whatsappURL, '_blank');
 
-    });
+        });
+
+    }
 
 });
+</script>
 
- </script>
 
 </body>
 </html>

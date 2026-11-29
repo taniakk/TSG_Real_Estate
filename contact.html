@@ -661,6 +661,51 @@
 </section>
 
 
+<!-- ================= CONTACT FORM WHATSAPP SCRIPT ================= -->
+ <script>
+document.addEventListener('DOMContentLoaded', function () {
+
+    const contactForm = document.querySelector('#contact-form .whatsappBookingForm');
+
+    if (contactForm) {
+
+        contactForm.addEventListener('submit', function (e) {
+
+            e.preventDefault();
+
+            const name = document.getElementById('name').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const property = document.getElementById('property').value;
+            const message = document.getElementById('message').value.trim();
+
+            const whatsappMessage =
+`Hello Altezza Group,
+
+I would like to enquire about your property.
+
+Full Name: ${name}
+Phone Number: ${phone}
+Email Address: ${email || 'Not provided'}
+Interested In: ${property}
+
+Message: ${message || 'No additional message'}
+
+Thank you.`;
+
+            const whatsappURL =
+                'https://wa.me/919638046688?text=' +
+                encodeURIComponent(whatsappMessage);
+
+            window.open(whatsappURL, '_blank');
+
+        });
+
+    }
+
+});
+</script>
+
 
 
 <!-- ================= FOOTER ================= -->
@@ -1017,41 +1062,7 @@ Thank you.`;
 
 </script>
 
-<!-- form js -->
- <script>
 
-document.querySelector('.whatsappBookingForm').addEventListener('submit', function (e) {
-
-    e.preventDefault();
-
-    const name = document.getElementById('name').value.trim();
-    const phone = document.getElementById('phone').value.trim();
-    const email = document.getElementById('email').value.trim();
-    const property = document.getElementById('property').value;
-    const message = document.getElementById('message').value.trim();
-
-    const whatsappMessage = 
-`Hello Altezza Group,
-
-I would like to enquire about your property.
-
-Full Name: ${name}
-Phone Number: ${phone}
-Email Address: ${email || 'Not provided'}
-Interested In: ${property}
-
-Message: ${message || 'No additional message'}
-
-Thank you.`;
-
-    const whatsappURL = 
-        `https://wa.me/919638604688?text=${encodeURIComponent(whatsappMessage)}`;
-
-    window.open(whatsappURL, '_blank');
-
-});
-
- </script>
 
 </body>
 </html>
