@@ -389,149 +389,125 @@
             </div>
 
 
-            <!-- RIGHT ENQUIRY FORM -->
-            <div data-aos="fade-left">
+            
+<!-- RIGHT ENQUIRY FORM -->
+<div data-aos="fade-left">
 
-                <div class="bg-[#171817]/95 backdrop-blur-md border border-[#c2a36b]/40 p-6 sm:p-8 lg:p-9 shadow-2xl">
+    <div class="bg-[#171817]/95 backdrop-blur-md border border-[#c2a36b]/40 p-5 sm:p-6 lg:p-7 shadow-2xl">
 
-                    <div class="mb-7">
+        <div class="mb-5">
 
-                        <p class="text-[#c2a36b] text-xs tracking-[.3em] uppercase mb-3">
-                            Let's Connect
-                        </p>
+            <p class="text-[#c2a36b] text-[10px] tracking-[.3em] uppercase mb-2">
+                Let's Connect
+            </p>
 
-                        <h2 class="text-2xl sm:text-3xl text-white">
-                            Enquire <span class="text-[#dfc99c]">Now</span>
-                        </h2>
+            <h2 class="text-xl sm:text-2xl text-white">
+                Enquire <span class="text-[#dfc99c]">Now</span>
+            </h2>
 
-                        <p class="text-white/55 text-sm mt-3 leading-6">
-                            Share your requirements and our team will help you
-                            find the right property.
-                        </p>
+            <p class="text-white/55 text-xs mt-2 leading-5">
+                Share your requirements and our team will help you
+                find the right property.
+            </p>
 
-                    </div>
+        </div>
 
+        <form class="whatsappBookingForm space-y-3">
 
-                    <form  class="whatsappBookingForm space-y-4">
+            <!-- NAME -->
+            <div>
+                <label for="heroName"
+                       class="block text-[#dfc99c] text-[10px] uppercase tracking-wider mb-1.5">
+                    Full Name *
+                </label>
 
-                        <!-- NAME -->
-                        <div>
-                            <label for="heroName"
-                                   class="block text-[#dfc99c] text-xs uppercase tracking-wider mb-2">
-                                Full Name *
-                            </label>
-
-                            <input
-                                type="text"
-                                id="heroName"
-                                name="name"
-                                required
-                                maxlength="80"
-                                autocomplete="name"
-                                placeholder="Enter your full name"
-                                class="w-full bg-[#22231f] border border-[#c2a36b]/30 px-4 py-3.5 text-white text-sm outline-none focus:border-[#c2a36b] transition"
-                            >
-                        </div>
-
-
-                        <!-- PHONE -->
-                        <div>
-                            <label for="heroPhone"
-                                   class="block text-[#dfc99c] text-xs uppercase tracking-wider mb-2">
-                                Phone Number *
-                            </label>
-
-                            <input
-                                type="tel"
-                                id="heroPhone"
-                                name="phone"
-                                required
-                                pattern="[0-9+\-\s]{10,15}"
-                                autocomplete="tel"
-                                placeholder="Enter your phone number"
-                                class="w-full bg-[#22231f] border border-[#c2a36b]/30 px-4 py-3.5 text-white text-sm outline-none focus:border-[#c2a36b] transition"
-                            >
-                        </div>
-
-
-                        <!-- EMAIL -->
-                        <div>
-                            <label for="heroEmail"
-                                   class="block text-[#dfc99c] text-xs uppercase tracking-wider mb-2">
-                                Email Address
-                            </label>
-
-                            <input
-                                type="email"
-                                id="heroEmail"
-                                name="email"
-                                autocomplete="email"
-                                placeholder="Enter your email address"
-                                class="w-full bg-[#22231f] border border-[#c2a36b]/30 px-4 py-3.5 text-white text-sm outline-none focus:border-[#c2a36b] transition"
-                            >
-                        </div>
-
-
-                        <!-- PROPERTY TYPE -->
-                        <div>
-                            <label for="heroProperty"
-                                   class="block text-[#dfc99c] text-xs uppercase tracking-wider mb-2">
-                                Interested In *
-                            </label>
-
-                            <select
-                                id="heroProperty"
-                                name="property"
-                                required
-                                class="w-full bg-[#22231f] border border-[#c2a36b]/30 px-4 py-3.5 text-white text-sm outline-none focus:border-[#c2a36b] transition"
-                            >
-                                <option value="" disabled selected>
-                                    Select Property Type
-                                </option>
-
-                                <option value="Status Altezza">Status Altezza</option>
-                                <option value="Altezza One">Altezza One</option>
-                                <option value="Residential Properties">Residential Properties</option>
-                                <option value="Commercial Properties">Commercial Properties</option>
-                                <option value="General Enquiry">General Enquiry</option>
-                            </select>
-                        </div>
-
-
-                        <!-- MESSAGE -->
-                        <div>
-                            <label for="heroMessage"
-                                   class="block text-[#dfc99c] text-xs uppercase tracking-wider mb-2">
-                                Your Message
-                            </label>
-
-                            <textarea
-                                id="heroMessage"
-                                name="message"
-                                rows="3"
-                                maxlength="1000"
-                                placeholder="Tell us about your requirements..."
-                                class="w-full bg-[#22231f] border border-[#c2a36b]/30 px-4 py-3.5 text-white text-sm outline-none focus:border-[#c2a36b] transition resize-none"
-                            ></textarea>
-                        </div>
-
-
-                        <!-- SUBMIT -->
-                        <button
-                            type="submit"
-                            class="gold-button w-full py-4 text-xs tracking-[.2em] uppercase font-semibold"
-                        >
-                            Send Enquiry
-                            <i class="fab fa-whatsapp ml-2 text-base"></i>
-                        </button>
-
-                      
-
-                    </form>
-
-                </div>
-
+                <input
+                    type="text"
+                    id="heroName"
+                    name="name"
+                    required
+                    maxlength="80"
+                    autocomplete="name"
+                    placeholder="Enter your full name"
+                    class="w-full bg-[#22231f] border border-[#c2a36b]/30 px-3.5 py-2.5 text-white text-xs outline-none focus:border-[#c2a36b] transition"
+                >
             </div>
+
+            <!-- PHONE -->
+            <div>
+                <label for="heroPhone"
+                       class="block text-[#dfc99c] text-[10px] uppercase tracking-wider mb-1.5">
+                    Phone Number *
+                </label>
+
+                <input
+                    type="tel"
+                    id="heroPhone"
+                    name="phone"
+                    required
+                    pattern="[0-9+\-\s]{10,15}"
+                    autocomplete="tel"
+                    placeholder="Enter your phone number"
+                    class="w-full bg-[#22231f] border border-[#c2a36b]/30 px-3.5 py-2.5 text-white text-xs outline-none focus:border-[#c2a36b] transition"
+                >
+            </div>
+
+            <!-- EMAIL -->
+            <div>
+                <label for="heroEmail"
+                       class="block text-[#dfc99c] text-[10px] uppercase tracking-wider mb-1.5">
+                    Email Address
+                </label>
+
+                <input
+                    type="email"
+                    id="heroEmail"
+                    name="email"
+                    autocomplete="email"
+                    placeholder="Enter your email address"
+                    class="w-full bg-[#22231f] border border-[#c2a36b]/30 px-3.5 py-2.5 text-white text-xs outline-none focus:border-[#c2a36b] transition"
+                >
+            </div>
+
+            <!-- PROPERTY TYPE -->
+            <div>
+                <label for="heroProperty"
+                       class="block text-[#dfc99c] text-[10px] uppercase tracking-wider mb-1.5">
+                    Interested In *
+                </label>
+
+                <select
+                    id="heroProperty"
+                    name="property"
+                    required
+                    class="w-full bg-[#22231f] border border-[#c2a36b]/30 px-3.5 py-2.5 text-white text-xs outline-none focus:border-[#c2a36b] transition"
+                >
+                    <option value="" disabled selected>Select Property Type</option>
+                    <option value="Status Altezza">Status Altezza</option>
+                    <option value="Altezza One">Altezza One</option>
+                    <option value="Residential Properties">Residential Properties</option>
+                    <option value="Commercial Properties">Commercial Properties</option>
+                    <option value="General Enquiry">General Enquiry</option>
+                </select>
+            </div>
+
+          
+
+            <!-- SUBMIT -->
+            <button
+                type="submit"
+                class="gold-button w-full py-3 text-[10px] tracking-[.2em] uppercase font-semibold"
+            >
+                Send Enquiry
+                <i class="fab fa-whatsapp ml-2 text-sm"></i>
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
 
         </div>
 
